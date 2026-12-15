@@ -36,9 +36,6 @@ dependencies {
     implementation 'org.apache.commons:commons-lang3:3.18.0'
     implementation 'com.google.guava:guava:33.3.0-jre'
 
-    implementation('no.fintlabs:fint-sse:3.0.0') {
-        exclude group: 'org.springframework.boot', module: 'spring-boot-starter-web'
-    }
     implementation 'no.fint:fint-event-model:3.0.2'
     implementation 'no.fint:fint-felles-resource-model-java:3.18.0'
 
