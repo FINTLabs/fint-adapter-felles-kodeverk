@@ -5,11 +5,12 @@ plugins {
     id 'groovy'
     id 'com.github.ben-manes.versions' version '0.48.0'
     id 'se.patrikerdes.use-latest-versions' version '0.2.18'
+    id 'org.jetbrains.kotlin.jvm'
+    id "org.jetbrains.kotlin.plugin.lombok" version '2.5.0'
 }
 
 group = 'no.fintlabs'
 version = '0.0.1-SNAPSHOT'
-sourceCompatibility = '17'
 
 jar {
     enabled = false
@@ -39,7 +40,7 @@ dependencies {
     implementation 'no.fint:fint-event-model:3.0.2'
     implementation 'no.fint:fint-felles-resource-model-java:3.18.0'
 
-    implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+    implementation 'org.springframework.boot:spring-boot-starter-webmvc:6.1'
     implementation 'org.springframework.boot:spring-boot-starter-restclient'
     implementation 'org.springframework.boot:spring-boot-starter-security'
     implementation 'org.springframework.boot:spring-boot-starter-actuator'
@@ -51,9 +52,13 @@ dependencies {
     testImplementation 'org.spockframework:spock-core:2.4-groovy-5.0'
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    testImplementation 'org.jetbrains.kotlin:kotlin-test'
 
 }
 
 test {
     useJUnitPlatform()
+}
+kotlin {
+    jvmToolchain(17)
 }

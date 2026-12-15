@@ -6,15 +6,11 @@ import no.fint.provider.felles.kodeverk.model.ssb.KlassCodeList;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
-import org.springframework.web.client.RestTemplate;
 
 @Component
 @Slf4j
 public class KlassClient {
-	
-	@Autowired
-	RestTemplate restTemplate;
-	
+
 	@Value("${fint.adapter.ssb-klass.root-url:https://data.ssb.no/api/klass/v1/classifications}")
 	String rootURL;
 
