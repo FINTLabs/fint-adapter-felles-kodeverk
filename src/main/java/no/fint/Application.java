@@ -1,18 +1,14 @@
 package no.fint;
 
 import lombok.extern.slf4j.Slf4j;
-import no.fint.oauth.OAuthConfig;
+import jakarta.annotation.PostConstruct;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.context.annotation.Import;
 import org.springframework.scheduling.annotation.EnableScheduling;
-
-import javax.annotation.PostConstruct;
 
 @Slf4j
 @EnableScheduling
-@Import(OAuthConfig.class)
 @SpringBootApplication
 public class Application {
 

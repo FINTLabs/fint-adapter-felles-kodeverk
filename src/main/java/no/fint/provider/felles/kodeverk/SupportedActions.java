@@ -5,7 +5,7 @@ import no.fint.model.felles.kodeverk.iso.IsoActions;
 import no.fint.provider.adapter.AbstractSupportedActions;
 import org.springframework.stereotype.Component;
 
-import javax.annotation.PostConstruct;
+import jakarta.annotation.PostConstruct;
 
 @Component
 public class SupportedActions extends AbstractSupportedActions {

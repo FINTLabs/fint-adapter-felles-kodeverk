@@ -6,6 +6,7 @@ import no.fint.event.model.Event;
 import no.fint.event.model.HeaderConstants;
 import no.fint.provider.adapter.FintAdapterProps;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.http.HttpEntity;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpMethod;
@@ -25,6 +26,7 @@ public class EventResponseService {
     private FintAdapterProps props;
 
     @Autowired
+    @Qualifier("providerRestTemplate")
     private RestTemplate restTemplate;
 
     /**

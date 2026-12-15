@@ -1,9 +1,7 @@
 server:
   port: 8091
 
-security:
-  basic:
-    enabled: false
+spring:
 
 management:
   endpoints:

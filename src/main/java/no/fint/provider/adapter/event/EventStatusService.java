@@ -9,6 +9,7 @@ import no.fint.event.model.Status;
 import no.fint.provider.adapter.FintAdapterProps;
 import no.fint.provider.felles.kodeverk.SupportedActions;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.http.HttpEntity;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpMethod;
@@ -28,6 +29,7 @@ public class EventStatusService {
     private FintAdapterProps props;
 
     @Autowired
+    @Qualifier("providerRestTemplate")
     private RestTemplate restTemplate;
 
     @Autowired
